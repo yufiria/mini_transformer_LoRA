@@ -118,17 +118,4 @@ python scripts/run_experiment.py \
 - LoRA 超参数：`--lora_rank --lora_alpha --lora_dropout --lr_lora`
 - 训练设置：`--steps --eval_interval --batch_size`
 
-## 7. 建议的 GitHub 展示重点
-
-1. 在 README 放入项目结构图 + 一键运行命令
-2. 展示 `loss_curve_full_vs_lora.png`
-3. 给出参数量对比（`metrics.json` 中的 `full_trainable` vs `lora_trainable`）
-4. 可额外加一段实验结论（LoRA 的效率优势与效果权衡）
-
 ---
-
-如果你希望，我还可以继续帮你补：
-
-- 训练后文本生成 demo（prompt -> response）
-- 更标准的 tokenizer（BPE）替代字符级 tokenizer
-- W&B / TensorBoard 日志接入
